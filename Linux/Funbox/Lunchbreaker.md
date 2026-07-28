@@ -1,7 +1,7 @@
 
 (NOTE: This was my first CTF, so it may be a comparatively shoddy write-up compared to others, and I occasionally referenced guides when stuck)
 
-![[Pasted image 20260727162338.png]]My initial scan showed three open ports:
+![[../../Images/Pasted image 20260727162338.png]]My initial scan showed three open ports:
 - 21 - FTP
 - 22 - SSH
 - 80 - HTTP
@@ -39,4 +39,4 @@ Once inside the server, I found a todo list left behind, where john told himself
 
 This was the final thing I needed to complete the CTF, and find the flag in the root users home directory :)
 
-![[Pasted image 20260728151536.png]]
+![[../../Images/Pasted image 20260728151536.png]]

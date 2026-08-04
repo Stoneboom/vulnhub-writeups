@@ -2,7 +2,7 @@ My first step was to do an NMAP scan, to see what attack vectors I had available
 
 ![](../../Images/Pasted%20image%2020260729203937.png)
 
-Quite a few ports were open, however I decided I'd check out the ones I'm more familiar with first, so I hecked to see what their website on port 80 had to show.
+Quite a few ports were open, however I decided I'd check out the ones I'm more familiar with first, so I checked to see what their website on port 80 had to show.
 
 The website was pretty plain, and nothing stood out to me initially, however when poking around using gobuster to check for hidden directories, I found something rather interesting![](Images/Pasted%20image%2020260729204635.png)
 
